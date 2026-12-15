@@ -1,0 +1,135 @@
+<html>
+<head>
+<title>Zootopia - About</title>
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "menu menu"
+    "content sidebar"
+    "footer2 footer2"
+    "footer footer";
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 80px 50px 350px 200px 50px;
+    gap: 10px;
+    background-color: #E6B84C;
+    padding: 5px;
+}
+.sec1 div.header {
+    grid-area: header;
+    background-color: #355C3B;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+.sec1 div.menu {
+    grid-area: menu;
+    background-color: #7FA65A;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 25px;
+    font-size: 18px;
+}
+
+.sec1 div.content {
+    grid-area: content;
+    background-color: #FFF3D6;
+    padding: 15px;
+}
+
+.sec1 div.sidebar {
+    grid-area: sidebar;
+    background-color: #D8E7C0;
+    padding: 15px;
+    text-align: center;
+}
+
+.sec1 div.footer2 {
+    grid-area: footer2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.sec1 div.footer2 div {
+    background-color: #7FA65A;
+    text-align: center;
+    padding: 50px;
+    color: white;
+}
+
+.sec1 div.footer {
+    grid-area: footer;
+    background-color: #355C3B;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+img {
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+<div class="header">
+ABOUT ZOOTOPIA
+</div>
+
+<div class="menu">
+<div class="menu">
+<a href="index.html">Home</a>
+<a href="kinoduruud.html">Characters</a>
+<a href="m.html">City</a>
+<a href="z.html">About</a>
+</div>
+<div class="content">
+<h2>About the Movie</h2>
+
+<img src="https://images.squarespace-cdn.com/content/v1/567608f90e4c117c4c5f82a8/1466390424320-U4Z2E9608EHV0S5R9SE5/image-asset.jpeg">
+
+<p>
+Zootopia бол Disney-ийн бүтээсэн хүүхэлдэйн кино юм.
+Энэ кино нь нөхөрлөл, итгэл, мөрөөдөл, ялгаатай
+байдлыг хүлээн зөвшөөрөх тухай өгүүлдэг.
+</p>
+
+<p>
+Judy болон Nick нар хамтран олон нууцыг тайлж,
+бусдад тусалдаг.
+</p>
+</div>
+
+<div class="sidebar">
+<h2>Movie Picture</h2>
+<img src="https://i.pinimg.com/736x/95/cb/4d/95cb4dad551f63fffdee8d0ffb4eeebe.jpg">
+<p>Friendship makes everything possible!</p>
+</div>
+
+<div class="footer2">
+<div>Friendship</div>
+<div>Trust</div>
+<div>Courage</div>
+<div>Dreams</div>
+</div>
+
+<div class="footer">
+Thank you for visiting Zootopia!
+</div>
+
+</div>
+</body>
+</html>

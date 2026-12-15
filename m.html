@@ -1,0 +1,132 @@
+<html>
+<head>
+<title>Zootopia City</title>
+
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "menu menu"
+    "content sidebar"
+    "footer2 footer2"
+    "footer footer";
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 80px 50px 350px 200px 50px;
+
+    gap: 0px;
+    background-color: #355C3B;
+    padding: 0px;
+}
+
+.sec1 div.header {
+    grid-area: header;
+    background-color: #355C3B;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.sec1 div.menu {
+    grid-area: menu;
+    background-color: #7FA65A;
+    text-align: center;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 25px;
+    font-size: 18px;
+}
+
+.sec1 div.content {
+    grid-area: content;
+    background-color: white;
+    padding: 5px;
+}
+
+.sec1 div.sidebar {
+    grid-area: sidebar;
+    background-color: #D8E7C0;
+    padding: 5px;
+    text-align: center;
+}
+.sec1 div.footer2 {
+    grid-area: footer2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0px;
+}
+.sec1 div.footer2 div {
+    background-color: #7FA65A;
+    text-align: center;
+    padding: 50px;
+    color: white;
+}
+
+.sec1 div.footer {
+    grid-area: footer;
+    background-color: #355C3B;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+img {
+    width: 90%;
+    height: 180px;
+    object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+<div class="header">
+Zootopia City
+</div>
+<div class="menu">
+<a href="index.html">Home</a>
+<a href="kinoduruud.html">Characters</a>
+<a href="m.html">City</a>
+<a href="z.html">About</a>
+</div>
+<div class="content">
+<h2>Zootopia City</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTknERQXwMiuynamWJMhGynNjkMAxVX70Yyoq2w3ymEjA&s=10">
+
+<p>
+Zootopia бол амьтад хамтдаа амьдардаг том хот юм.
+</p>
+
+<p>
+Хот нь олон өөр бүсээс бүрддэг.
+</p>
+</div>
+
+<div class="sidebar">
+<h3>City View</h3>
+<img src="https://darkridedatabase.com/wp-content/uploads/2023/08/Zootopia-Shanghai-Concept.jpg">
+</div>
+
+<div class="footer2">
+<div>Sahara Square</div>
+<div>Tundratown</div>
+<div>Rainforest</div>
+<div>Downtown</div>
+</div>
+
+<div class="footer">
+Zootopia City
+</div>
+
+</div>
+
+</body>
+</html>
